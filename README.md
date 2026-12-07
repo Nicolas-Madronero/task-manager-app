@@ -3,7 +3,9 @@ Nicolas Madronero Martinez
 ### Student Number: 
 222017792 
 
-### Selected them: 
+### Selected theme: 
+Personal to-do list
+
 ### Short explanation of design: 
 ### Explanation
 #### Features: 
