@@ -18,7 +18,7 @@ This is a single-page application for organizing tasks using the Kanban methodol
 - Delete a task with a dropdown in its count.
   
 #### How to open and close the app
-1. Put t.html, t.css and task.js in the same folder.
-2. Check that the last script tag in t.html is <script src="task.js"></script>. My earlier t.html pointed to t.js, so rename one of them to match.
-3. Double-click t.html to open it in a browser. It needs no server, install or setup. It does need an internet connection the first time, to download React.
+1. Put index.html, task.css and task.js in the same folder.
+2. Double-click index.html to open it in a browser. It needs no server, install or setup. It does need an internet connection the first time, to download React.
+   
 #### CDN resources used 
