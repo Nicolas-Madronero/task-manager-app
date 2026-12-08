@@ -24,4 +24,5 @@ This is a single-page application for organizing tasks using the Kanban methodol
 #### CDN resources used 
 - React 18: https://unpkg.com/react@18/umd/react.development.js
 - ReactDOM 18: https://unpkg.com/react-dom@18/umd/react-dom.development.js
+
 There is no Babel script, because the code uses React.createElement instead of JSX.
